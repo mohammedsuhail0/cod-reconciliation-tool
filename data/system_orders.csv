@@ -1,0 +1,501 @@
+order_id,order_date,store_area,rider_id,rider_name,payment_mode,expected_amount
+COD-1001,2026-10-12,Bandlaguda,R-02,Kiran,UPI on Delivery,1111
+COD-1002,2026-10-16,Bandlaguda,R-12,Tarun,Cash,254
+COD-1003,2026-10-16,Madhapur,R-04,Arjun,UPI on Delivery,929
+COD-1004,2026-10-15,Kondapur,R-04,Arjun,Cash,912
+COD-1005,2026-10-14,Kondapur,R-06,Ravi,Cash,344
+COD-1006,2026-10-14,Gachibowli,R-10,Zaid,Cash,1197
+COD-1007,2026-10-16,Kondapur,R-02,Kiran,Cash,524
+COD-1008,2026-10-13,Banjara Hills,R-11,Prakash,Cash,1153
+COD-1009,2026-10-15,Kondapur,R-05,Sameer,Cash,973
+COD-1010,2026-10-14,Madhapur,R-11,Prakash,Cash,1059
+COD-1011,2026-10-13,Bandlaguda,R-04,Arjun,Cash,746
+COD-1012,2026-10-14,Kukatpally,R-04,Arjun,Cash,1244
+COD-1013,2026-10-14,Gachibowli,R-07,Faisal,Cash,227
+COD-1014,2026-10-13,Bandlaguda,R-08,Deepak,UPI on Delivery,487
+COD-1015,2026-10-15,Bandlaguda,R-10,Zaid,Cash,1316
+COD-1016,2026-10-15,Madhapur,R-09,Nikhil,Cash,259
+COD-1017,2026-10-15,Madhapur,R-13,Ajay,Cash,921
+COD-1018,2026-10-16,Kukatpally,R-05,Sameer,Cash,1268
+COD-1019,2026-10-14,Kukatpally,R-13,Ajay,Cash,1147
+COD-1020,2026-10-14,Kondapur,R-01,Imran,UPI on Delivery,1413
+COD-1021,2026-10-16,Bandlaguda,R-05,Sameer,UPI on Delivery,938
+COD-1022,2026-10-12,Kukatpally,R-15,Vikram,Cash,925
+COD-1023,2026-10-14,Gachibowli,R-15,Vikram,UPI on Delivery,454
+COD-1024,2026-10-15,Banjara Hills,R-12,Tarun,UPI on Delivery,1209
+COD-1025,2026-10-14,Kukatpally,R-03,Suresh,Cash,831
+COD-1026,2026-10-13,Bandlaguda,R-12,Tarun,Cash,1074
+COD-1027,2026-10-16,Kondapur,R-15,Vikram,UPI on Delivery,731
+COD-1028,2026-10-13,Kukatpally,R-09,Nikhil,Cash,911
+COD-1029,2026-10-12,Madhapur,R-02,Kiran,Cash,1266
+COD-1030,2026-10-16,Kondapur,R-04,Arjun,Cash,313
+COD-1031,2026-10-12,Kondapur,R-04,Arjun,Cash,267
+COD-1032,2026-10-12,Bandlaguda,R-01,Imran,Cash,219
+COD-1033,2026-10-16,Madhapur,R-04,Arjun,Cash,728
+COD-1034,2026-10-16,Banjara Hills,R-08,Deepak,Cash,268
+COD-1035,2026-10-15,Madhapur,R-03,Suresh,UPI on Delivery,776
+COD-1036,2026-10-12,Madhapur,R-07,Faisal,Cash,1431
+COD-1037,2026-10-16,Gachibowli,R-07,Faisal,Cash,1007
+COD-1038,2026-10-16,Banjara Hills,R-10,Zaid,Cash,220
+COD-1039,2026-10-16,Kukatpally,R-15,Vikram,Cash,346
+COD-1040,2026-10-13,Banjara Hills,R-11,Prakash,UPI on Delivery,669
+COD-1041,2026-10-16,Banjara Hills,R-07,Faisal,Cash,880
+COD-1042,2026-10-13,Bandlaguda,R-06,Ravi,UPI on Delivery,488
+COD-1043,2026-10-12,Gachibowli,R-15,Vikram,Cash,152
+COD-1044,2026-10-13,Kukatpally,R-05,Sameer,Cash,1363
+COD-1045,2026-10-16,Madhapur,R-08,Deepak,Cash,1062
+COD-1046,2026-10-13,Bandlaguda,R-02,Kiran,Cash,486
+COD-1047,2026-10-13,Gachibowli,R-10,Zaid,UPI on Delivery,1080
+COD-1048,2026-10-14,Kukatpally,R-08,Deepak,Cash,1326
+COD-1049,2026-10-12,Gachibowli,R-01,Imran,UPI on Delivery,577
+COD-1050,2026-10-16,Bandlaguda,R-08,Deepak,Cash,1064
+COD-1051,2026-10-12,Madhapur,R-09,Nikhil,UPI on Delivery,1233
+COD-1052,2026-10-12,Gachibowli,R-15,Vikram,UPI on Delivery,1318
+COD-1053,2026-10-16,Gachibowli,R-13,Ajay,Cash,1298
+COD-1054,2026-10-13,Madhapur,R-14,Salman,UPI on Delivery,1419
+COD-1055,2026-10-14,Bandlaguda,R-15,Vikram,Cash,1165
+COD-1056,2026-10-13,Madhapur,R-05,Sameer,Cash,1171
+COD-1057,2026-10-13,Kondapur,R-04,Arjun,Cash,1210
+COD-1058,2026-10-12,Madhapur,R-04,Arjun,Cash,1005
+COD-1059,2026-10-16,Gachibowli,R-06,Ravi,Cash,664
+COD-1060,2026-10-16,Gachibowli,R-03,Suresh,Cash,1401
+COD-1061,2026-10-14,Kondapur,R-06,Ravi,Cash,712
+COD-1062,2026-10-15,Gachibowli,R-01,Imran,UPI on Delivery,142
+COD-1063,2026-10-14,Bandlaguda,R-15,Vikram,Cash,956
+COD-1064,2026-10-15,Gachibowli,R-11,Prakash,Cash,567
+COD-1065,2026-10-13,Bandlaguda,R-07,Faisal,Cash,946
+COD-1066,2026-10-13,Gachibowli,R-05,Sameer,Cash,703
+COD-1067,2026-10-15,Madhapur,R-09,Nikhil,UPI on Delivery,1180
+COD-1068,2026-10-16,Bandlaguda,R-11,Prakash,UPI on Delivery,579
+COD-1069,2026-10-12,Madhapur,R-03,Suresh,Cash,201
+COD-1070,2026-10-16,Kondapur,R-07,Faisal,Cash,395
+COD-1071,2026-10-12,Bandlaguda,R-12,Tarun,Cash,1309
+COD-1072,2026-10-15,Bandlaguda,R-09,Nikhil,UPI on Delivery,206
+COD-1073,2026-10-15,Madhapur,R-13,Ajay,Cash,1015
+COD-1074,2026-10-16,Kukatpally,R-14,Salman,Cash,699
+COD-1075,2026-10-14,Kondapur,R-08,Deepak,Cash,1125
+COD-1076,2026-10-14,Bandlaguda,R-04,Arjun,Cash,716
+COD-1077,2026-10-13,Kukatpally,R-02,Kiran,Cash,338
+COD-1078,2026-10-15,Banjara Hills,R-07,Faisal,Cash,573
+COD-1079,2026-10-16,Kondapur,R-07,Faisal,Cash,1379
+COD-1080,2026-10-12,Kondapur,R-08,Deepak,Cash,1375
+COD-1081,2026-10-16,Kondapur,R-09,Nikhil,UPI on Delivery,1188
+COD-1082,2026-10-15,Kondapur,R-01,Imran,Cash,580
+COD-1083,2026-10-16,Madhapur,R-10,Zaid,Cash,175
+COD-1084,2026-10-15,Banjara Hills,R-11,Prakash,Cash,318
+COD-1085,2026-10-15,Gachibowli,R-04,Arjun,Cash,568
+COD-1086,2026-10-12,Kondapur,R-05,Sameer,Cash,756
+COD-1087,2026-10-12,Bandlaguda,R-02,Kiran,UPI on Delivery,1128
+COD-1088,2026-10-13,Madhapur,R-04,Arjun,Cash,760
+COD-1089,2026-10-14,Bandlaguda,R-05,Sameer,Cash,360
+COD-1090,2026-10-16,Gachibowli,R-02,Kiran,Cash,174
+COD-1091,2026-10-13,Kondapur,R-07,Faisal,UPI on Delivery,240
+COD-1092,2026-10-12,Kukatpally,R-13,Ajay,Cash,1183
+COD-1093,2026-10-16,Gachibowli,R-02,Kiran,Cash,988
+COD-1094,2026-10-14,Banjara Hills,R-07,Faisal,Cash,973
+COD-1095,2026-10-14,Bandlaguda,R-09,Nikhil,Cash,947
+COD-1096,2026-10-14,Kukatpally,R-05,Sameer,Cash,1256
+COD-1097,2026-10-16,Kondapur,R-10,Zaid,Cash,1015
+COD-1098,2026-10-15,Gachibowli,R-03,Suresh,Cash,418
+COD-1099,2026-10-14,Bandlaguda,R-15,Vikram,UPI on Delivery,868
+COD-1100,2026-10-15,Madhapur,R-12,Tarun,Cash,986
+COD-1101,2026-10-15,Gachibowli,R-04,Arjun,Cash,1046
+COD-1102,2026-10-14,Kukatpally,R-09,Nikhil,Cash,697
+COD-1103,2026-10-13,Gachibowli,R-05,Sameer,UPI on Delivery,298
+COD-1104,2026-10-13,Bandlaguda,R-03,Suresh,Cash,423
+COD-1105,2026-10-14,Kukatpally,R-10,Zaid,UPI on Delivery,1424
+COD-1106,2026-10-16,Gachibowli,R-01,Imran,Cash,306
+COD-1107,2026-10-15,Bandlaguda,R-03,Suresh,Cash,274
+COD-1108,2026-10-13,Kondapur,R-06,Ravi,Cash,1405
+COD-1109,2026-10-15,Banjara Hills,R-07,Faisal,Cash,237
+COD-1110,2026-10-13,Gachibowli,R-02,Kiran,Cash,295
+COD-1111,2026-10-16,Madhapur,R-13,Ajay,Cash,638
+COD-1112,2026-10-16,Kondapur,R-05,Sameer,Cash,954
+COD-1113,2026-10-12,Madhapur,R-05,Sameer,UPI on Delivery,346
+COD-1114,2026-10-16,Kondapur,R-08,Deepak,Cash,756
+COD-1115,2026-10-15,Bandlaguda,R-14,Salman,UPI on Delivery,233
+COD-1116,2026-10-13,Bandlaguda,R-10,Zaid,UPI on Delivery,697
+COD-1117,2026-10-12,Madhapur,R-02,Kiran,Cash,357
+COD-1118,2026-10-12,Gachibowli,R-08,Deepak,Cash,754
+COD-1119,2026-10-15,Kukatpally,R-09,Nikhil,Cash,713
+COD-1120,2026-10-12,Kukatpally,R-05,Sameer,Cash,260
+COD-1121,2026-10-12,Gachibowli,R-10,Zaid,UPI on Delivery,1140
+COD-1122,2026-10-16,Gachibowli,R-03,Suresh,Cash,711
+COD-1123,2026-10-14,Kondapur,R-06,Ravi,UPI on Delivery,1018
+COD-1124,2026-10-15,Gachibowli,R-11,Prakash,Cash,1206
+COD-1125,2026-10-15,Gachibowli,R-02,Kiran,Cash,1273
+COD-1126,2026-10-13,Kondapur,R-01,Imran,Cash,819
+COD-1127,2026-10-16,Madhapur,R-05,Sameer,Cash,312
+COD-1128,2026-10-16,Banjara Hills,R-01,Imran,UPI on Delivery,1187
+COD-1129,2026-10-13,Kondapur,R-02,Kiran,Cash,1440
+COD-1130,2026-10-14,Madhapur,R-08,Deepak,Cash,807
+COD-1131,2026-10-15,Kondapur,R-04,Arjun,Cash,862
+COD-1132,2026-10-13,Bandlaguda,R-15,Vikram,Cash,1272
+COD-1133,2026-10-16,Gachibowli,R-15,Vikram,Cash,490
+COD-1134,2026-10-15,Kukatpally,R-10,Zaid,Cash,1273
+COD-1135,2026-10-16,Kukatpally,R-13,Ajay,Cash,634
+COD-1136,2026-10-15,Madhapur,R-10,Zaid,Cash,446
+COD-1137,2026-10-15,Kondapur,R-12,Tarun,UPI on Delivery,646
+COD-1138,2026-10-14,Kukatpally,R-10,Zaid,Cash,1279
+COD-1139,2026-10-13,Madhapur,R-07,Faisal,Cash,238
+COD-1140,2026-10-14,Bandlaguda,R-02,Kiran,Cash,1257
+COD-1141,2026-10-16,Kondapur,R-14,Salman,Cash,187
+COD-1142,2026-10-12,Gachibowli,R-04,Arjun,Cash,709
+COD-1143,2026-10-13,Banjara Hills,R-08,Deepak,Cash,1049
+COD-1144,2026-10-14,Banjara Hills,R-05,Sameer,UPI on Delivery,631
+COD-1145,2026-10-13,Kukatpally,R-11,Prakash,Cash,363
+COD-1146,2026-10-15,Bandlaguda,R-04,Arjun,UPI on Delivery,1336
+COD-1147,2026-10-12,Kondapur,R-05,Sameer,Cash,1318
+COD-1148,2026-10-15,Madhapur,R-02,Kiran,Cash,1378
+COD-1149,2026-10-14,Gachibowli,R-08,Deepak,Cash,401
+COD-1150,2026-10-14,Kondapur,R-10,Zaid,Cash,893
+COD-1151,2026-10-14,Bandlaguda,R-07,Faisal,Cash,151
+COD-1152,2026-10-13,Gachibowli,R-13,Ajay,Cash,935
+COD-1153,2026-10-13,Gachibowli,R-11,Prakash,Cash,963
+COD-1154,2026-10-13,Kukatpally,R-06,Ravi,Cash,258
+COD-1155,2026-10-16,Madhapur,R-03,Suresh,Cash,1288
+COD-1156,2026-10-15,Madhapur,R-05,Sameer,Cash,1407
+COD-1157,2026-10-12,Banjara Hills,R-08,Deepak,UPI on Delivery,324
+COD-1158,2026-10-16,Kondapur,R-14,Salman,Cash,619
+COD-1159,2026-10-15,Kukatpally,R-02,Kiran,Cash,623
+COD-1160,2026-10-13,Gachibowli,R-02,Kiran,Cash,758
+COD-1161,2026-10-15,Banjara Hills,R-11,Prakash,Cash,1331
+COD-1162,2026-10-14,Banjara Hills,R-01,Imran,Cash,1445
+COD-1163,2026-10-16,Gachibowli,R-11,Prakash,UPI on Delivery,689
+COD-1164,2026-10-15,Kondapur,R-10,Zaid,Cash,1370
+COD-1165,2026-10-15,Madhapur,R-08,Deepak,Cash,1385
+COD-1166,2026-10-14,Gachibowli,R-09,Nikhil,Cash,219
+COD-1167,2026-10-13,Kondapur,R-02,Kiran,Cash,981
+COD-1168,2026-10-16,Madhapur,R-03,Suresh,UPI on Delivery,409
+COD-1169,2026-10-13,Madhapur,R-06,Ravi,Cash,1173
+COD-1170,2026-10-14,Madhapur,R-09,Nikhil,Cash,1186
+COD-1171,2026-10-13,Banjara Hills,R-06,Ravi,Cash,911
+COD-1172,2026-10-16,Bandlaguda,R-07,Faisal,Cash,289
+COD-1173,2026-10-12,Kukatpally,R-10,Zaid,UPI on Delivery,732
+COD-1174,2026-10-14,Bandlaguda,R-09,Nikhil,Cash,740
+COD-1175,2026-10-12,Kondapur,R-07,Faisal,Cash,782
+COD-1176,2026-10-13,Gachibowli,R-10,Zaid,Cash,226
+COD-1177,2026-10-15,Bandlaguda,R-06,Ravi,Cash,1443
+COD-1178,2026-10-12,Banjara Hills,R-13,Ajay,UPI on Delivery,1257
+COD-1179,2026-10-15,Kondapur,R-06,Ravi,Cash,662
+COD-1180,2026-10-13,Gachibowli,R-06,Ravi,Cash,1040
+COD-1181,2026-10-12,Banjara Hills,R-07,Faisal,Cash,1115
+COD-1182,2026-10-16,Kukatpally,R-09,Nikhil,Cash,572
+COD-1183,2026-10-12,Kondapur,R-14,Salman,Cash,1409
+COD-1184,2026-10-15,Madhapur,R-03,Suresh,Cash,434
+COD-1185,2026-10-14,Banjara Hills,R-13,Ajay,Cash,892
+COD-1186,2026-10-16,Kukatpally,R-10,Zaid,Cash,174
+COD-1187,2026-10-14,Bandlaguda,R-13,Ajay,Cash,1347
+COD-1188,2026-10-15,Madhapur,R-10,Zaid,Cash,231
+COD-1189,2026-10-13,Kondapur,R-06,Ravi,Cash,625
+COD-1190,2026-10-12,Banjara Hills,R-15,Vikram,Cash,344
+COD-1191,2026-10-15,Bandlaguda,R-07,Faisal,Cash,935
+COD-1192,2026-10-15,Banjara Hills,R-06,Ravi,Cash,285
+COD-1193,2026-10-16,Madhapur,R-07,Faisal,UPI on Delivery,212
+COD-1194,2026-10-14,Madhapur,R-13,Ajay,Cash,519
+COD-1195,2026-10-13,Bandlaguda,R-07,Faisal,UPI on Delivery,309
+COD-1196,2026-10-15,Gachibowli,R-02,Kiran,Cash,1269
+COD-1197,2026-10-14,Banjara Hills,R-14,Salman,Cash,894
+COD-1198,2026-10-12,Banjara Hills,R-07,Faisal,UPI on Delivery,1406
+COD-1199,2026-10-14,Bandlaguda,R-15,Vikram,Cash,255
+COD-1200,2026-10-15,Kukatpally,R-02,Kiran,Cash,1280
+COD-1201,2026-10-12,Banjara Hills,R-09,Nikhil,UPI on Delivery,835
+COD-1202,2026-10-13,Bandlaguda,R-14,Salman,UPI on Delivery,450
+COD-1203,2026-10-12,Madhapur,R-13,Ajay,Cash,372
+COD-1204,2026-10-16,Kukatpally,R-08,Deepak,Cash,982
+COD-1205,2026-10-12,Madhapur,R-08,Deepak,Cash,754
+COD-1206,2026-10-12,Gachibowli,R-09,Nikhil,Cash,547
+COD-1207,2026-10-12,Gachibowli,R-02,Kiran,Cash,946
+COD-1208,2026-10-12,Bandlaguda,R-15,Vikram,UPI on Delivery,729
+COD-1209,2026-10-15,Madhapur,R-01,Imran,Cash,276
+COD-1210,2026-10-12,Bandlaguda,R-03,Suresh,Cash,465
+COD-1211,2026-10-14,Kukatpally,R-03,Suresh,Cash,628
+COD-1212,2026-10-12,Bandlaguda,R-10,Zaid,Cash,1174
+COD-1213,2026-10-15,Kukatpally,R-11,Prakash,UPI on Delivery,512
+COD-1214,2026-10-14,Madhapur,R-15,Vikram,Cash,546
+COD-1215,2026-10-16,Banjara Hills,R-05,Sameer,Cash,633
+COD-1216,2026-10-16,Bandlaguda,R-11,Prakash,Cash,262
+COD-1217,2026-10-13,Gachibowli,R-03,Suresh,Cash,588
+COD-1218,2026-10-14,Madhapur,R-02,Kiran,Cash,1246
+COD-1219,2026-10-16,Bandlaguda,R-15,Vikram,Cash,189
+COD-1220,2026-10-13,Kukatpally,R-07,Faisal,UPI on Delivery,353
+COD-1221,2026-10-13,Gachibowli,R-11,Prakash,Cash,1410
+COD-1222,2026-10-13,Madhapur,R-09,Nikhil,Cash,545
+COD-1223,2026-10-15,Bandlaguda,R-10,Zaid,Cash,745
+COD-1224,2026-10-13,Kondapur,R-03,Suresh,UPI on Delivery,1190
+COD-1225,2026-10-14,Kondapur,R-14,Salman,Cash,866
+COD-1226,2026-10-12,Banjara Hills,R-05,Sameer,Cash,1140
+COD-1227,2026-10-13,Kondapur,R-02,Kiran,Cash,1210
+COD-1228,2026-10-14,Kondapur,R-09,Nikhil,Cash,449
+COD-1229,2026-10-14,Banjara Hills,R-14,Salman,UPI on Delivery,1177
+COD-1230,2026-10-13,Kondapur,R-12,Tarun,Cash,1134
+COD-1231,2026-10-14,Banjara Hills,R-01,Imran,UPI on Delivery,423
+COD-1232,2026-10-12,Kukatpally,R-07,Faisal,UPI on Delivery,1157
+COD-1233,2026-10-16,Kondapur,R-11,Prakash,Cash,739
+COD-1234,2026-10-16,Kukatpally,R-01,Imran,UPI on Delivery,893
+COD-1235,2026-10-16,Gachibowli,R-04,Arjun,Cash,686
+COD-1236,2026-10-16,Kukatpally,R-09,Nikhil,Cash,1170
+COD-1237,2026-10-14,Bandlaguda,R-07,Faisal,Cash,472
+COD-1238,2026-10-12,Madhapur,R-12,Tarun,Cash,1151
+COD-1239,2026-10-13,Gachibowli,R-14,Salman,Cash,1228
+COD-1240,2026-10-13,Madhapur,R-13,Ajay,Cash,223
+COD-1241,2026-10-13,Banjara Hills,R-13,Ajay,Cash,1300
+COD-1242,2026-10-14,Kukatpally,R-08,Deepak,UPI on Delivery,188
+COD-1243,2026-10-14,Banjara Hills,R-14,Salman,Cash,498
+COD-1244,2026-10-15,Kondapur,R-15,Vikram,UPI on Delivery,584
+COD-1245,2026-10-12,Kukatpally,R-05,Sameer,Cash,1092
+COD-1246,2026-10-14,Madhapur,R-09,Nikhil,Cash,561
+COD-1247,2026-10-15,Kondapur,R-10,Zaid,Cash,358
+COD-1248,2026-10-15,Gachibowli,R-10,Zaid,Cash,500
+COD-1249,2026-10-13,Gachibowli,R-09,Nikhil,UPI on Delivery,1388
+COD-1250,2026-10-13,Kondapur,R-01,Imran,Cash,228
+COD-1251,2026-10-13,Banjara Hills,R-10,Zaid,Cash,1030
+COD-1252,2026-10-16,Kukatpally,R-03,Suresh,Cash,621
+COD-1253,2026-10-13,Banjara Hills,R-01,Imran,Cash,794
+COD-1254,2026-10-15,Gachibowli,R-12,Tarun,Cash,421
+COD-1255,2026-10-13,Madhapur,R-02,Kiran,Cash,1257
+COD-1256,2026-10-14,Banjara Hills,R-13,Ajay,Cash,1015
+COD-1257,2026-10-13,Gachibowli,R-14,Salman,UPI on Delivery,1072
+COD-1258,2026-10-13,Banjara Hills,R-04,Arjun,Cash,450
+COD-1259,2026-10-15,Kukatpally,R-06,Ravi,UPI on Delivery,1193
+COD-1260,2026-10-15,Gachibowli,R-07,Faisal,Cash,829
+COD-1261,2026-10-12,Gachibowli,R-11,Prakash,Cash,729
+COD-1262,2026-10-16,Madhapur,R-07,Faisal,Cash,1333
+COD-1263,2026-10-13,Gachibowli,R-03,Suresh,UPI on Delivery,563
+COD-1264,2026-10-12,Gachibowli,R-14,Salman,Cash,468
+COD-1265,2026-10-12,Kukatpally,R-09,Nikhil,UPI on Delivery,798
+COD-1266,2026-10-16,Madhapur,R-11,Prakash,Cash,1084
+COD-1267,2026-10-12,Banjara Hills,R-02,Kiran,Cash,1383
+COD-1268,2026-10-12,Kondapur,R-10,Zaid,Cash,792
+COD-1269,2026-10-15,Madhapur,R-13,Ajay,Cash,530
+COD-1270,2026-10-15,Kondapur,R-08,Deepak,UPI on Delivery,407
+COD-1271,2026-10-14,Bandlaguda,R-14,Salman,UPI on Delivery,1418
+COD-1272,2026-10-13,Banjara Hills,R-06,Ravi,Cash,751
+COD-1273,2026-10-15,Banjara Hills,R-05,Sameer,Cash,1272
+COD-1274,2026-10-16,Gachibowli,R-15,Vikram,UPI on Delivery,1085
+COD-1275,2026-10-15,Kukatpally,R-08,Deepak,Cash,1292
+COD-1276,2026-10-15,Kondapur,R-09,Nikhil,UPI on Delivery,1406
+COD-1277,2026-10-16,Gachibowli,R-08,Deepak,Cash,1296
+COD-1278,2026-10-13,Banjara Hills,R-07,Faisal,Cash,1296
+COD-1279,2026-10-16,Kondapur,R-01,Imran,Cash,876
+COD-1280,2026-10-16,Kukatpally,R-08,Deepak,Cash,506
+COD-1281,2026-10-14,Kondapur,R-06,Ravi,Cash,871
+COD-1282,2026-10-16,Kukatpally,R-07,Faisal,Cash,193
+COD-1283,2026-10-15,Kondapur,R-09,Nikhil,UPI on Delivery,335
+COD-1284,2026-10-16,Madhapur,R-07,Faisal,Cash,1109
+COD-1285,2026-10-15,Kukatpally,R-09,Nikhil,Cash,1068
+COD-1286,2026-10-12,Gachibowli,R-11,Prakash,Cash,1424
+COD-1287,2026-10-12,Bandlaguda,R-11,Prakash,Cash,922
+COD-1288,2026-10-13,Kukatpally,R-10,Zaid,Cash,1085
+COD-1289,2026-10-15,Kukatpally,R-13,Ajay,UPI on Delivery,334
+COD-1290,2026-10-12,Banjara Hills,R-04,Arjun,Cash,718
+COD-1291,2026-10-16,Kondapur,R-09,Nikhil,Cash,1346
+COD-1292,2026-10-15,Kukatpally,R-06,Ravi,Cash,828
+COD-1293,2026-10-16,Kukatpally,R-06,Ravi,Cash,604
+COD-1294,2026-10-16,Madhapur,R-05,Sameer,Cash,531
+COD-1295,2026-10-15,Bandlaguda,R-12,Tarun,Cash,555
+COD-1296,2026-10-14,Bandlaguda,R-05,Sameer,Cash,300
+COD-1297,2026-10-13,Gachibowli,R-13,Ajay,Cash,520
+COD-1298,2026-10-14,Kondapur,R-11,Prakash,UPI on Delivery,1119
+COD-1299,2026-10-14,Kukatpally,R-12,Tarun,UPI on Delivery,320
+COD-1300,2026-10-13,Kukatpally,R-04,Arjun,Cash,209
+COD-1301,2026-10-13,Bandlaguda,R-13,Ajay,UPI on Delivery,147
+COD-1302,2026-10-13,Kondapur,R-08,Deepak,Cash,1130
+COD-1303,2026-10-16,Banjara Hills,R-11,Prakash,Cash,444
+COD-1304,2026-10-12,Madhapur,R-15,Vikram,Cash,1446
+COD-1305,2026-10-14,Bandlaguda,R-14,Salman,Cash,1289
+COD-1306,2026-10-15,Gachibowli,R-05,Sameer,Cash,1436
+COD-1307,2026-10-14,Kukatpally,R-08,Deepak,Cash,393
+COD-1308,2026-10-13,Bandlaguda,R-05,Sameer,Cash,158
+COD-1309,2026-10-16,Madhapur,R-03,Suresh,Cash,1262
+COD-1310,2026-10-12,Banjara Hills,R-07,Faisal,UPI on Delivery,382
+COD-1311,2026-10-15,Banjara Hills,R-05,Sameer,Cash,449
+COD-1312,2026-10-12,Bandlaguda,R-10,Zaid,Cash,483
+COD-1313,2026-10-14,Banjara Hills,R-08,Deepak,Cash,349
+COD-1314,2026-10-16,Gachibowli,R-06,Ravi,UPI on Delivery,429
+COD-1315,2026-10-15,Kukatpally,R-06,Ravi,Cash,1060
+COD-1316,2026-10-13,Madhapur,R-13,Ajay,Cash,1031
+COD-1317,2026-10-16,Gachibowli,R-02,Kiran,UPI on Delivery,287
+COD-1318,2026-10-16,Gachibowli,R-14,Salman,UPI on Delivery,719
+COD-1319,2026-10-12,Kukatpally,R-08,Deepak,Cash,734
+COD-1320,2026-10-14,Kondapur,R-11,Prakash,Cash,1087
+COD-1321,2026-10-12,Madhapur,R-10,Zaid,Cash,199
+COD-1322,2026-10-12,Banjara Hills,R-15,Vikram,Cash,1432
+COD-1323,2026-10-13,Madhapur,R-13,Ajay,Cash,1143
+COD-1324,2026-10-15,Kondapur,R-14,Salman,UPI on Delivery,632
+COD-1325,2026-10-15,Madhapur,R-09,Nikhil,UPI on Delivery,833
+COD-1326,2026-10-16,Gachibowli,R-08,Deepak,Cash,696
+COD-1327,2026-10-14,Gachibowli,R-03,Suresh,Cash,387
+COD-1328,2026-10-12,Kondapur,R-10,Zaid,Cash,455
+COD-1329,2026-10-12,Bandlaguda,R-12,Tarun,Cash,461
+COD-1330,2026-10-12,Madhapur,R-13,Ajay,Cash,324
+COD-1331,2026-10-16,Kukatpally,R-06,Ravi,Cash,923
+COD-1332,2026-10-13,Bandlaguda,R-09,Nikhil,Cash,682
+COD-1333,2026-10-15,Bandlaguda,R-11,Prakash,Cash,868
+COD-1334,2026-10-16,Bandlaguda,R-07,Faisal,Cash,558
+COD-1335,2026-10-16,Madhapur,R-13,Ajay,UPI on Delivery,760
+COD-1336,2026-10-12,Kondapur,R-15,Vikram,Cash,877
+COD-1337,2026-10-13,Madhapur,R-05,Sameer,Cash,573
+COD-1338,2026-10-13,Banjara Hills,R-09,Nikhil,Cash,208
+COD-1339,2026-10-16,Banjara Hills,R-04,Arjun,UPI on Delivery,1089
+COD-1340,2026-10-12,Gachibowli,R-05,Sameer,UPI on Delivery,417
+COD-1341,2026-10-13,Kondapur,R-15,Vikram,UPI on Delivery,1051
+COD-1342,2026-10-14,Gachibowli,R-13,Ajay,Cash,639
+COD-1343,2026-10-12,Kondapur,R-08,Deepak,Cash,1192
+COD-1344,2026-10-14,Madhapur,R-06,Ravi,UPI on Delivery,682
+COD-1345,2026-10-16,Kukatpally,R-15,Vikram,Cash,899
+COD-1346,2026-10-16,Madhapur,R-07,Faisal,Cash,1232
+COD-1347,2026-10-15,Gachibowli,R-05,Sameer,Cash,1406
+COD-1348,2026-10-13,Gachibowli,R-03,Suresh,Cash,1084
+COD-1349,2026-10-16,Bandlaguda,R-01,Imran,Cash,184
+COD-1350,2026-10-13,Banjara Hills,R-07,Faisal,UPI on Delivery,1244
+COD-1351,2026-10-16,Banjara Hills,R-04,Arjun,Cash,737
+COD-1352,2026-10-15,Kukatpally,R-15,Vikram,Cash,1004
+COD-1353,2026-10-12,Kukatpally,R-07,Faisal,Cash,162
+COD-1354,2026-10-15,Kukatpally,R-14,Salman,UPI on Delivery,1196
+COD-1355,2026-10-13,Kukatpally,R-03,Suresh,Cash,391
+COD-1356,2026-10-14,Kondapur,R-02,Kiran,Cash,1397
+COD-1357,2026-10-12,Madhapur,R-05,Sameer,Cash,996
+COD-1358,2026-10-15,Kondapur,R-09,Nikhil,Cash,214
+COD-1359,2026-10-14,Kondapur,R-11,Prakash,Cash,881
+COD-1360,2026-10-16,Madhapur,R-04,Arjun,Cash,763
+COD-1361,2026-10-16,Gachibowli,R-15,Vikram,Cash,878
+COD-1362,2026-10-16,Banjara Hills,R-04,Arjun,Cash,329
+COD-1363,2026-10-16,Kukatpally,R-04,Arjun,Cash,1233
+COD-1364,2026-10-13,Kondapur,R-13,Ajay,Cash,1176
+COD-1365,2026-10-15,Banjara Hills,R-02,Kiran,Cash,444
+COD-1366,2026-10-14,Kukatpally,R-07,Faisal,Cash,179
+COD-1367,2026-10-16,Madhapur,R-06,Ravi,Cash,1373
+COD-1368,2026-10-16,Kondapur,R-02,Kiran,UPI on Delivery,527
+COD-1369,2026-10-13,Madhapur,R-07,Faisal,Cash,1109
+COD-1370,2026-10-14,Gachibowli,R-08,Deepak,Cash,1137
+COD-1371,2026-10-16,Kondapur,R-08,Deepak,Cash,867
+COD-1372,2026-10-12,Gachibowli,R-09,Nikhil,Cash,922
+COD-1373,2026-10-12,Kondapur,R-07,Faisal,UPI on Delivery,1090
+COD-1374,2026-10-13,Kondapur,R-03,Suresh,Cash,492
+COD-1375,2026-10-15,Kondapur,R-05,Sameer,Cash,533
+COD-1376,2026-10-15,Bandlaguda,R-11,Prakash,UPI on Delivery,918
+COD-1377,2026-10-14,Banjara Hills,R-07,Faisal,Cash,1243
+COD-1378,2026-10-16,Gachibowli,R-07,Faisal,Cash,318
+COD-1379,2026-10-13,Kondapur,R-06,Ravi,Cash,1404
+COD-1380,2026-10-13,Kondapur,R-10,Zaid,Cash,567
+COD-1381,2026-10-16,Banjara Hills,R-15,Vikram,UPI on Delivery,402
+COD-1382,2026-10-13,Bandlaguda,R-08,Deepak,Cash,714
+COD-1383,2026-10-15,Kondapur,R-11,Prakash,Cash,322
+COD-1384,2026-10-15,Bandlaguda,R-07,Faisal,Cash,237
+COD-1385,2026-10-16,Bandlaguda,R-07,Faisal,Cash,188
+COD-1386,2026-10-12,Kukatpally,R-11,Prakash,UPI on Delivery,283
+COD-1387,2026-10-12,Bandlaguda,R-10,Zaid,Cash,878
+COD-1388,2026-10-12,Kondapur,R-02,Kiran,UPI on Delivery,269
+COD-1389,2026-10-16,Kukatpally,R-12,Tarun,Cash,430
+COD-1390,2026-10-16,Kukatpally,R-12,Tarun,Cash,337
+COD-1391,2026-10-13,Banjara Hills,R-02,Kiran,Cash,596
+COD-1392,2026-10-15,Kondapur,R-06,Ravi,Cash,268
+COD-1393,2026-10-12,Bandlaguda,R-02,Kiran,Cash,1252
+COD-1394,2026-10-16,Bandlaguda,R-04,Arjun,UPI on Delivery,369
+COD-1395,2026-10-15,Kondapur,R-04,Arjun,UPI on Delivery,965
+COD-1396,2026-10-16,Banjara Hills,R-12,Tarun,Cash,1297
+COD-1397,2026-10-13,Bandlaguda,R-04,Arjun,Cash,505
+COD-1398,2026-10-14,Kukatpally,R-03,Suresh,Cash,567
+COD-1399,2026-10-14,Kondapur,R-09,Nikhil,Cash,922
+COD-1400,2026-10-13,Kondapur,R-10,Zaid,Cash,1206
+COD-1401,2026-10-14,Bandlaguda,R-03,Suresh,Cash,294
+COD-1402,2026-10-15,Madhapur,R-09,Nikhil,UPI on Delivery,688
+COD-1403,2026-10-16,Kondapur,R-11,Prakash,UPI on Delivery,1048
+COD-1404,2026-10-14,Madhapur,R-03,Suresh,Cash,1243
+COD-1405,2026-10-13,Kondapur,R-03,Suresh,Cash,1208
+COD-1406,2026-10-15,Bandlaguda,R-14,Salman,Cash,780
+COD-1407,2026-10-12,Madhapur,R-05,Sameer,Cash,500
+COD-1408,2026-10-15,Kukatpally,R-12,Tarun,Cash,860
+COD-1409,2026-10-14,Kukatpally,R-14,Salman,Cash,850
+COD-1410,2026-10-12,Madhapur,R-07,Faisal,UPI on Delivery,1104
+COD-1411,2026-10-14,Kondapur,R-05,Sameer,Cash,1269
+COD-1412,2026-10-16,Madhapur,R-04,Arjun,Cash,1043
+COD-1413,2026-10-13,Madhapur,R-14,Salman,Cash,1195
+COD-1414,2026-10-14,Madhapur,R-06,Ravi,Cash,519
+COD-1415,2026-10-12,Bandlaguda,R-14,Salman,Cash,318
+COD-1416,2026-10-13,Bandlaguda,R-03,Suresh,Cash,467
+COD-1417,2026-10-15,Bandlaguda,R-07,Faisal,Cash,326
+COD-1418,2026-10-12,Banjara Hills,R-11,Prakash,Cash,668
+COD-1419,2026-10-14,Kondapur,R-08,Deepak,Cash,902
+COD-1420,2026-10-14,Bandlaguda,R-12,Tarun,Cash,1254
+COD-1421,2026-10-14,Madhapur,R-08,Deepak,Cash,563
+COD-1422,2026-10-15,Kukatpally,R-14,Salman,Cash,1173
+COD-1423,2026-10-12,Kondapur,R-01,Imran,UPI on Delivery,1358
+COD-1424,2026-10-13,Kondapur,R-04,Arjun,Cash,1296
+COD-1425,2026-10-14,Gachibowli,R-02,Kiran,Cash,468
+COD-1426,2026-10-14,Banjara Hills,R-07,Faisal,UPI on Delivery,1091
+COD-1427,2026-10-13,Banjara Hills,R-01,Imran,UPI on Delivery,765
+COD-1428,2026-10-12,Kondapur,R-01,Imran,Cash,1051
+COD-1429,2026-10-12,Madhapur,R-08,Deepak,Cash,440
+COD-1430,2026-10-14,Gachibowli,R-06,Ravi,UPI on Delivery,320
+COD-1431,2026-10-16,Banjara Hills,R-09,Nikhil,UPI on Delivery,151
+COD-1432,2026-10-13,Bandlaguda,R-12,Tarun,Cash,1345
+COD-1433,2026-10-12,Banjara Hills,R-03,Suresh,Cash,912
+COD-1434,2026-10-14,Madhapur,R-04,Arjun,UPI on Delivery,984
+COD-1435,2026-10-12,Kukatpally,R-05,Sameer,Cash,1251
+COD-1436,2026-10-15,Kukatpally,R-04,Arjun,Cash,527
+COD-1437,2026-10-15,Madhapur,R-08,Deepak,Cash,288
+COD-1438,2026-10-14,Banjara Hills,R-06,Ravi,Cash,313
+COD-1439,2026-10-12,Kondapur,R-13,Ajay,Cash,162
+COD-1440,2026-10-12,Madhapur,R-01,Imran,Cash,1383
+COD-1441,2026-10-15,Kukatpally,R-13,Ajay,Cash,695
+COD-1442,2026-10-16,Gachibowli,R-02,Kiran,UPI on Delivery,1346
+COD-1443,2026-10-12,Bandlaguda,R-13,Ajay,Cash,546
+COD-1444,2026-10-12,Banjara Hills,R-04,Arjun,Cash,1351
+COD-1445,2026-10-13,Gachibowli,R-11,Prakash,UPI on Delivery,296
+COD-1446,2026-10-16,Gachibowli,R-09,Nikhil,Cash,1166
+COD-1447,2026-10-12,Gachibowli,R-12,Tarun,Cash,1151
+COD-1448,2026-10-14,Kukatpally,R-02,Kiran,Cash,1073
+COD-1449,2026-10-16,Banjara Hills,R-08,Deepak,UPI on Delivery,359
+COD-1450,2026-10-12,Kukatpally,R-11,Prakash,Cash,439
+COD-1451,2026-10-12,Banjara Hills,R-04,Arjun,Cash,758
+COD-1452,2026-10-15,Banjara Hills,R-09,Nikhil,UPI on Delivery,434
+COD-1453,2026-10-12,Gachibowli,R-14,Salman,Cash,889
+COD-1454,2026-10-16,Madhapur,R-04,Arjun,Cash,1426
+COD-1455,2026-10-14,Gachibowli,R-13,Ajay,Cash,569
+COD-1456,2026-10-16,Madhapur,R-05,Sameer,UPI on Delivery,1168
+COD-1457,2026-10-13,Kondapur,R-13,Ajay,UPI on Delivery,1100
+COD-1458,2026-10-16,Banjara Hills,R-04,Arjun,Cash,594
+COD-1459,2026-10-14,Bandlaguda,R-07,Faisal,UPI on Delivery,276
+COD-1460,2026-10-14,Madhapur,R-12,Tarun,UPI on Delivery,262
+COD-1461,2026-10-14,Bandlaguda,R-15,Vikram,Cash,741
+COD-1462,2026-10-15,Bandlaguda,R-14,Salman,Cash,238
+COD-1463,2026-10-14,Madhapur,R-05,Sameer,Cash,1255
+COD-1464,2026-10-14,Gachibowli,R-08,Deepak,UPI on Delivery,446
+COD-1465,2026-10-13,Kukatpally,R-02,Kiran,Cash,278
+COD-1466,2026-10-13,Kukatpally,R-06,Ravi,Cash,732
+COD-1467,2026-10-14,Madhapur,R-13,Ajay,Cash,1223
+COD-1468,2026-10-13,Madhapur,R-02,Kiran,Cash,1409
+COD-1469,2026-10-13,Gachibowli,R-14,Salman,Cash,181
+COD-1470,2026-10-12,Kukatpally,R-04,Arjun,UPI on Delivery,745
+COD-1471,2026-10-13,Madhapur,R-03,Suresh,Cash,1219
+COD-1472,2026-10-16,Banjara Hills,R-10,Zaid,Cash,479
+COD-1473,2026-10-15,Banjara Hills,R-04,Arjun,Cash,1200
+COD-1474,2026-10-12,Gachibowli,R-02,Kiran,Cash,1374
+COD-1475,2026-10-15,Bandlaguda,R-07,Faisal,Cash,179
+COD-1476,2026-10-14,Madhapur,R-05,Sameer,UPI on Delivery,724
+COD-1477,2026-10-13,Kukatpally,R-10,Zaid,Cash,988
+COD-1478,2026-10-14,Banjara Hills,R-02,Kiran,Cash,642
+COD-1479,2026-10-16,Kukatpally,R-04,Arjun,Cash,1181
+COD-1480,2026-10-15,Kukatpally,R-13,Ajay,Cash,591
+COD-1481,2026-10-13,Gachibowli,R-10,Zaid,Cash,178
+COD-1482,2026-10-16,Kukatpally,R-06,Ravi,UPI on Delivery,1449
+COD-1483,2026-10-13,Bandlaguda,R-01,Imran,Cash,894
+COD-1484,2026-10-13,Madhapur,R-03,Suresh,Cash,916
+COD-1485,2026-10-16,Bandlaguda,R-06,Ravi,UPI on Delivery,878
+COD-1486,2026-10-14,Kondapur,R-09,Nikhil,Cash,370
+COD-1487,2026-10-15,Banjara Hills,R-09,Nikhil,UPI on Delivery,141
+COD-1488,2026-10-14,Madhapur,R-15,Vikram,UPI on Delivery,218
+COD-1489,2026-10-16,Banjara Hills,R-14,Salman,Cash,1267
+COD-1490,2026-10-12,Kondapur,R-10,Zaid,Cash,581
+COD-1491,2026-10-15,Kondapur,R-13,Ajay,UPI on Delivery,990
+COD-1492,2026-10-14,Kukatpally,R-13,Ajay,UPI on Delivery,432
+COD-1493,2026-10-13,Gachibowli,R-03,Suresh,Cash,1095
+COD-1494,2026-10-13,Kukatpally,R-01,Imran,UPI on Delivery,929
+COD-1495,2026-10-14,Kondapur,R-03,Suresh,UPI on Delivery,1116
+COD-1496,2026-10-12,Bandlaguda,R-15,Vikram,Cash,1216
+COD-1497,2026-10-12,Madhapur,R-12,Tarun,Cash,599
+COD-1498,2026-10-15,Kondapur,R-12,Tarun,Cash,1410
+COD-1499,2026-10-12,Kukatpally,R-07,Faisal,UPI on Delivery,1226
+COD-1500,2026-10-12,Banjara Hills,R-05,Sameer,Cash,558
