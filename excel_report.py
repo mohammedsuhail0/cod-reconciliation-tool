@@ -102,9 +102,11 @@ def build_excel_report(
     df: pd.DataFrame,
     tolerance: float = 0.0,
     notes_map: dict[str, str] | None = None,
+    issues_map: dict[str, str] | None = None,
 ) -> bytes:
     summary = compute_summary(df)
     notes = notes_map or {}
+    user_issues = issues_map or {}
     wb = Workbook()
 
     # Tab 1: Summary
@@ -226,13 +228,25 @@ def build_excel_report(
         "Action / Note": df["order_id"].astype(str).map(lambda oid: notes.get(oid, "")),
     })
 
-    # Tab 2: Exceptions Only
-    exc_out = all_out[all_out["Status"] != "Matched"].sort_values("Difference (₹)", ascending=True).reset_index(drop=True)
+    # Tab 2: Exceptions Only (no pre-filled Issue column — uses user-entered label)
+    exc_raw = df[df["status"] != "Matched"].sort_values("difference", ascending=True).reset_index(drop=True)
+    exc_out = pd.DataFrame({
+        "Order ID": exc_raw["order_id"],
+        "Date": exc_raw["order_date"],
+        "Area": exc_raw["store_area"],
+        "Rider": exc_raw["rider_label"],
+        "Payment Mode": exc_raw["payment_mode"],
+        "Expected (₹)": exc_raw["expected_amount"],
+        "Collected (₹)": exc_raw["collected_amount"],
+        "Difference (₹)": exc_raw["difference"],
+        "Rider Entries": exc_raw["rider_row_count"],
+        "Your Issue Label": exc_raw["order_id"].astype(str).map(lambda oid: user_issues.get(oid, "")),
+        "Resolution Note": exc_raw["order_id"].astype(str).map(lambda oid: notes.get(oid, "")),
+    })
     ws_exc = wb.create_sheet("Exceptions Only")
     _write_table(
         ws_exc,
         exc_out,
-        status_col="Status",
         currency_cols=("Expected (₹)", "Collected (₹)", "Difference (₹)"),
     )
 
